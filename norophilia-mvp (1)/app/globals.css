@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-dark: #454661;
+  --primary-brown: #a27267;
+  --primary-light: #c4a484;
+  --secondary-navy: #00274d;
+  --secondary-beige: #c4a484;
+  --secondary-gray: #dce1e3;
+  --secondary-cream: #f7f3ef;
+  --secondary-black: #15161a;
+  --secondary-tan: #d9a67c;
+  --secondary-off-white: #f4f1ed;
+}
+
+@layer base {
+  body {
+    background-color: #f7f3ef;
+    color: #15161a;
+    font-family: var(--font-opensans);
+  }
+
+  .font-playfair {
+    font-family: var(--font-playfair);
+  }
+
+  .font-inter {
+    font-family: var(--font-inter);
+  }
+
+  .font-cairo {
+    font-family: var(--font-cairo);
+  }
+
+  .font-cinzel {
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .font-opensans {
+    font-family: var(--font-opensans);
+  }
+
+  .font-tajawal {
+    font-family: var(--font-cairo); /* Using Cairo as fallback for Tajawal */
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-dark text-white px-6 py-3 rounded-lg hover:bg-opacity-90 transition-all duration-200 font-medium;
+  }
+
+  .btn-secondary {
+    @apply bg-primary-brown text-white px-6 py-3 rounded-lg hover:bg-opacity-90 transition-all duration-200 font-medium;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100 p-6;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary-dark focus:border-transparent outline-none transition-all duration-200;
+  }
+}
